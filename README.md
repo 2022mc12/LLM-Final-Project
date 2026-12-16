@@ -45,11 +45,11 @@ Test Data
 4. Click `Stop` when you are done, and click on transcribe audio. The transcribed text and initial proposal should be populated.
 5. In the feedback textbox, enter something like "Change the duration of the first task to an hour".
 6. Click Submit Plan, and a success message should show up, and the events will be scheduled on the Google Calendar.
-
+(See the Demo recording for example run-through and outputs)
 
 # Evaluation 
 The accuracy evaluations were done manually by looking at the Google Calendar events that are scheduled. Here is an example output:
 
 
-To run the latency evaluation, run `python3 gradioUI.py` in one terminal to start the application, then run `python3  evaluation.py` in the `experiments` folder.
+To run the latency evaluation, run `python3 gradioUI.py` in one terminal to start the application, then run `python3  evaluation.py` in the `experiments` folder. 
 (Remember to activate the environment in both terminals)
