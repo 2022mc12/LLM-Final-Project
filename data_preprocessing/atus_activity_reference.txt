@@ -1,0 +1,337 @@
+American Time Use Survey (ATUS)
+Population: Participants aged 18 and over
+Metric: Average hours spent per day in 2025
+
+Activity: Sleeping
+Average hours per day: 8.97
+
+Activity: Grooming
+Average hours per day: 0.84
+
+Activity: Health-related self care
+Average hours per day: 1.14
+
+Activity: Personal activities
+Average hours per day: 1.32
+
+Activity: Housework
+Average hours per day: 1.56
+
+Activity: Interior cleaning
+Average hours per day: 1.41
+
+Activity: Laundry
+Average hours per day: 1.05
+
+Activity: Storing interior household items
+Average hours per day: 0.41
+
+Activity: Food preparation and cleanup
+Average hours per day: 1.11
+
+Activity: Food and drink preparation
+Average hours per day: 0.92
+
+Activity: Kitchen and food cleanup
+Average hours per day: 0.59
+
+Activity: Interior maintenance
+Average hours per day: 1.95
+
+Activity: Exterior maintenance
+Average hours per day: 2.28
+
+Activity: Lawn and garden care
+Average hours per day: 1.92
+
+Activity: Animal and pet care
+Average hours per day: 0.75
+
+Activity: Care for animals and pets (not veterinary care)
+Average hours per day: 0.54
+
+Activity: Walking
+Average hours per day: 0.76
+
+Activity: Vehicle care (by self)
+Average hours per day: 1.59
+
+Activity: Appliance
+Average hours per day: 1.24
+
+Activity: Financial management
+Average hours per day: 1.07
+
+Activity: Household and personal organization and planning
+Average hours per day: 0.91
+
+Activity: Household and personal mail and messages
+Average hours per day: 0.46
+
+Activity: Household and personal e-mail and messages
+Average hours per day: 0.69
+
+Activity: Caring for and helping household children (except activities related to education and health)
+Average hours per day: 1.96
+
+Activity: Physical care for household children
+Average hours per day: 1.18
+
+Activity: Reading to and with household children
+Average hours per day: 0.52
+
+Activity: Playing with household children
+Average hours per day: 1.58
+
+Activity: Talking with and listening to household children
+Average hours per day: 0.61
+
+Activity: Attending household children's events
+Average hours per day: 1.81
+
+Activity: Activities related to household children's education
+Average hours per day: 1.22
+
+Activity: Helping household children with homework
+Average hours per day: 0.91
+
+Activity: Activities related to household children's health
+Average hours per day: 0.97
+
+Activity: Caring for household adults
+Average hours per day: 1.34
+
+Activity: Physical care for household adults
+Average hours per day: 1.17
+
+Activity: Helping household adults
+Average hours per day: 0.52
+
+Activity: Caring for nonhousehold adults
+Average hours per day: 2.07
+
+Activity: Helping nonhousehold adults
+Average hours per day: 1.0
+
+Activity: Working
+Average hours per day: 7.66
+
+Activity: Work-related activities
+Average hours per day: nan
+
+Activity: Other income-generating activities
+Average hours per day: 3.97
+
+Activity: Job search and interviewing
+Average hours per day: 2.55
+
+Activity: Attending class
+Average hours per day: 3.27
+
+Activity: Taking class for degree
+Average hours per day: 3.31
+
+Activity: Homework and research
+Average hours per day: 3.55
+
+Activity: Consumer goods purchases
+Average hours per day: 0.88
+
+Activity: Grocery shopping
+Average hours per day: 0.78
+
+Activity: Professional and personal care services
+Average hours per day: 1.34
+
+Activity: Financial services and banking
+Average hours per day: 0.42
+
+Activity: Medical and care services
+Average hours per day: 1.62
+
+Activity: Personal care services
+Average hours per day: 1.11
+
+Activity: Household services
+Average hours per day: 0.89
+
+Activity: Home maintenance
+Average hours per day: 1.65
+
+Activity: Vehicle maintenance and repair services (not done by self)
+Average hours per day: 0.7
+
+Activity: Civic obligations and participation
+Average hours per day: nan
+
+Activity: Eating and drinking
+Average hours per day: 1.15
+
+Activity: Socializing
+Average hours per day: 4.95
+
+Activity: Socializing and communicating (except social events)
+Average hours per day: 1.82
+
+Activity: Attending or hosting social events
+Average hours per day: 3.02
+
+Activity: Relaxing and leisure
+Average hours per day: 4.43
+
+Activity: Relaxing and thinking
+Average hours per day: 1.71
+
+Activity: Playing games
+Average hours per day: 2.56
+
+Activity: Computer use for leisure
+Average hours per day: 1.53
+
+Activity: Reading for personal interest
+Average hours per day: 1.68
+
+Activity: Arts and entertainment (other than sports)
+Average hours per day: 2.8
+
+Activity: Sports
+Average hours per day: 1.49
+
+Activity: Participating in sports
+Average hours per day: 1.42
+
+Activity: Walking
+Average hours per day: 0.95
+
+Activity: Attending sporting or recreational events
+Average hours per day: 3.02
+
+Activity: Religious and spiritual activities
+Average hours per day: 1.37
+
+Activity: Attending religious services
+Average hours per day: 1.91
+
+Activity: Participation in religious practices
+Average hours per day: 0.79
+
+Activity: Volunteer activities
+Average hours per day: 2.14
+
+Activity: Administrative and support activities (volunteering)
+Average hours per day: 1.77
+
+Activity: Social service and care activities (volunteering)
+Average hours per day: 1.78
+
+Activity: Indoor and outdoor maintenance
+Average hours per day: 1.31
+
+Activity: Participating in performance and cultural activities (volunteering)
+Average hours per day: 2.31
+
+Activity: Attending meetings
+Average hours per day: 1.66
+
+Activity: Telephone calls (to or from)
+Average hours per day: 1.03
+
+Activity: Travel related to personal care
+Average hours per day: 0.6
+
+Activity: Travel related to household activities
+Average hours per day: 0.61
+
+Activity: Travel related to caring for and helping household members
+Average hours per day: 0.72
+
+Activity: Travel related to caring for and helping nonhousehold members
+Average hours per day: 0.65
+
+Activity: Travel related to work
+Average hours per day: 0.76
+
+Activity: Travel related to education
+Average hours per day: 0.63
+
+Activity: Travel related to eating and drinking
+Average hours per day: 0.62
+
+Activity: Travel related to telephone calls
+Average hours per day: 0.46
+
+Activity: Personal care activities (includes travel)
+Average hours per day: 9.73
+
+Activity: Household activities (includes travel)
+Average hours per day: 2.51
+
+Activity: Household management
+Average hours per day: 0.95
+
+Activity: Caring for and helping household members (includes travel)
+Average hours per day: 2.26
+
+Activity: Caring for and helping household children
+Average hours per day: 2.12
+
+Activity: Caring for and helping household adults
+Average hours per day: 0.9
+
+Activity: Caring for and helping nonhousehold members (includes travel)
+Average hours per day: 2.0
+
+Activity: Caring for and helping nonhousehold children
+Average hours per day: 2.03
+
+Activity: Caring for and helping nonhousehold adults
+Average hours per day: 1.18
+
+Activity: Working and work-related activities (includes travel)
+Average hours per day: 8.01
+
+Activity: Educational activities (includes travel)
+Average hours per day: 4.49
+
+Activity: Purchasing goods and services (includes travel)
+Average hours per day: 1.75
+
+Activity: Travel related to purchasing goods and services
+Average hours per day: 0.7
+
+Activity: Eating and drinking (includes travel)
+Average hours per day: 1.26
+
+Activity: Leisure and sports (includes travel)
+Average hours per day: 5.42
+
+Activity: Socializing and communicating
+Average hours per day: 1.95
+
+Activity: Watching TV
+Average hours per day: 3.55
+
+Activity: Travel related to leisure and sports
+Average hours per day: 0.67
+
+Activity: Organizational
+Average hours per day: 2.01
+
+Activity: Volunteering (organizational and civic activities)
+Average hours per day: 2.15
+
+Activity: Telephone calls
+Average hours per day: 1.0
+
+Activity: Other activities
+Average hours per day: 1.35
+
+Activity: Travel related to organizational
+Average hours per day: 0.52
+
+Activity: Government services
+Average hours per day: 0.91
+
+Activity: Household and personal messages
+Average hours per day: 0.63
+

@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.venv/
+venv/
+env/
+chroma_db/
+chroma/
+.DS_Store
+src/credentials.json
+src/token.json
+src/__pycache__/
+src/chroma_db/
