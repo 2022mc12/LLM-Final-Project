@@ -76,7 +76,7 @@ def update_calendar(events):
 	events = events["tasks"]
 
 	for event in events:
-		created_events.append(add_event(event["summary"], event["description"], event["start"], event["end"]))
+		add_event(event["summary"], event["description"], event["start"], event["end"])
 
 
 def get_existing_events():
